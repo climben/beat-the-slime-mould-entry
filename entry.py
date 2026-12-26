@@ -46,8 +46,8 @@ CYCLE_PEN = 0.55   # how much we discount a link that only adds redundancy
 CAND_K = 20        # neighbours per anchor considered as a closing link
 CUT_CUT = 30.0     # km: longest closing link we will lay
 DET_CUT = 6.0      # km: longest straightening link we will lay
-CRIT_RATIO = 0.02  # share of the track that may strand a peak
-DET_TARGET = 1.34  # average detour we aim for
+CRIT_RATIO = 0.025  # share of the track that may strand a peak
+DET_TARGET = 1.36  # average detour we aim for
 BUDGET = 420.0     # seconds we may spend; we always write a network before the limit
 
 INF = 1e9
